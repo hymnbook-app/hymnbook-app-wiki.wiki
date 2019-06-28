@@ -1,0 +1,1 @@
+This document outlines the main domain entities involved in the app.
